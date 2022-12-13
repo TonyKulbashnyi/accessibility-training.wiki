@@ -12,6 +12,47 @@
 6. <img width="314" alt="image" src="https://user-images.githubusercontent.com/45437538/207311766-aba3eadb-6f7a-4144-954a-04491d6585fe.png">
 7. <img width="314" alt="image" src="https://user-images.githubusercontent.com/45437538/207311810-024a4e08-631b-4ef0-ae80-d6c094616cca.png">
 
+### Accessebility Cheker
+
+1. 
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311984-16b7cdf6-f976-4170-a74d-e85e2e3fb4f1.png">
+2. 
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207312007-622584df-ab98-4f89-9a87-2f56960942d0.png">
+
+### Wave
+
+1. <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207312064-f267ccfe-42f5-4fae-af6c-2ecef19c183c.png">
+
+### Summary
+
+In my opinion, all three tools gave us a list of existing problems for our site in varying degrees, but the most important and main problems were highlighted in all three audits
+
+
+## Task 2 Work with VoiceOver
+
+1. links
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/45437538/207312329-6118e0e3-6049-4aa0-ac54-9c9b97c87d33.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/45437538/207312341-efe99e7b-6099-4818-9e2e-a9c39061da20.png">
+2. headings
+<img width="225" alt="image" src="https://user-images.githubusercontent.com/45437538/207312415-d41e3879-be7e-4092-abf3-e8b8364b1015.png">
+3. form elements
+<img width="225" alt="image" src="https://user-images.githubusercontent.com/45437538/207312451-df28f58c-9895-4301-b7e6-8c2f965781b6.png">
+4. landmarks
+<img width="202" alt="image" src="https://user-images.githubusercontent.com/45437538/207312566-7f5f487d-7ba1-4826-9793-a3f055dae3c1.png">
+
+## Task 3 Work with contrast - Color Contrast Analyzer
+
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207312878-98c678d4-b762-4ac0-8bcb-9ec980c98294.png">
+
+List of contrast issues:
+1. Bad contrast for h1 title as we have additional animated elements (snowflakes)
+2. Bad readable selection title “Find your training” as it used so light gray color
+3. Bad readable cart title and language options
+<img width="340" alt="image" src="https://user-images.githubusercontent.com/45437538/207313131-9d687a17-bb5d-4c2a-8c69-01a06e3f28d3.png">
+
+
+
+
 
 
 
