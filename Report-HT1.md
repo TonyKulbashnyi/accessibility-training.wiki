@@ -40,6 +40,7 @@ In my opinion, all three tools gave us a list of existing problems for our site 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/45437538/207312329-6118e0e3-6049-4aa0-ac54-9c9b97c87d33.png">
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/45437538/207312341-efe99e7b-6099-4818-9e2e-a9c39061da20.png">
 ***
+
 2. headings
 <img width="225" alt="image" src="https://user-images.githubusercontent.com/45437538/207312415-d41e3879-be7e-4092-abf3-e8b8364b1015.png">
 ***
