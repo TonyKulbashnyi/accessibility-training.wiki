@@ -6,22 +6,22 @@
 
 1. Each ARIA `role` supports a specific subset of `aria-*` attributes. Mismatching these invalidates the `aria-*` attributes
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311562-cc831bf2-d8c6-4a21-87be-c5dc7b2561d3.png">
-***
+
 2. When a button doesn't have an accessible name, screen readers announce it as "button", making it unusable for users who rely on screen readers.
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311607-6316940c-e26f-4aa0-819f-98041356bd82.png">
-***
+
 3. Labels ensure that form controls are announced properly by assistive technologies, like screen readers.
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311657-77209ed2-a406-4585-af04-dd60042e4686.png">
-***
+
 4. Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311687-6dd82e7d-2e8a-4d85-ae17-00021204f305.png">
-***
+
 5. Disabling zooming is problematic for users with low vision who rely on screen magnification to properly see the contents of a web page.
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311735-bba69c70-61e1-4a49-a7f7-88eb2c208cdf.png">
-***
+
 6. Low-contrast text is difficult or impossible for many users to read.
 <img width="314" alt="image" src="https://user-images.githubusercontent.com/45437538/207311766-aba3eadb-6f7a-4144-954a-04491d6585fe.png">
-***
+
 7. Screen readers have a specific way of announcing lists. Ensuring proper list structure aids screen reader output.
 <img width="314" alt="image" src="https://user-images.githubusercontent.com/45437538/207311810-024a4e08-631b-4ef0-ae80-d6c094616cca.png">
 
@@ -29,6 +29,7 @@
 
 1. 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311984-16b7cdf6-f976-4170-a74d-e85e2e3fb4f1.png">
+
 2. 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207312007-622584df-ab98-4f89-9a87-2f56960942d0.png">
 
@@ -43,23 +44,23 @@ In my opinion, all three tools gave us a list of existing problems for our site 
 
 ## Task 2 Work with VoiceOver
 
-1. 
-links
+1. links
+
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/45437538/207312329-6118e0e3-6049-4aa0-ac54-9c9b97c87d33.png">
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/45437538/207312341-efe99e7b-6099-4818-9e2e-a9c39061da20.png">
-***
-2. 
-headings
+
+2. headings
+
 <img width="225" alt="image" src="https://user-images.githubusercontent.com/45437538/207312415-d41e3879-be7e-4092-abf3-e8b8364b1015.png">
-***
-3. 
-form elements
+
+3. form elements
+
 <img width="225" alt="image" src="https://user-images.githubusercontent.com/45437538/207312451-df28f58c-9895-4301-b7e6-8c2f965781b6.png">
-***
-4. 
-landmarks
+
+4. landmarks
+
 <img width="202" alt="image" src="https://user-images.githubusercontent.com/45437538/207312566-7f5f487d-7ba1-4826-9793-a3f055dae3c1.png">
-***
+
 
 ## Task 3 Work with contrast - Color Contrast Analyzer
 
