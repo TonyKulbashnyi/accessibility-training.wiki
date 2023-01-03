@@ -27,11 +27,24 @@
 
 ### Accessebility Cheker
 
-1. 
+**List of issues**
+ 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207311984-16b7cdf6-f976-4170-a74d-e85e2e3fb4f1.png">
 
-2. 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207312007-622584df-ab98-4f89-9a87-2f56960942d0.png">
+
+1. Link without a text alternative - each <a> tag
+2. Button without a text alternative - each <button> tag f.e.: Button.slider-arrow.slider-arrow--prev
+3. Page zoom is restricted - The viewport element on this page prevents users from zooming in or scaling text content.
+4. Text not included in an ARIA landmark - f.e.: <div class="hero-banner__heading">Jumpstart ... </div>
+5. Container element is empty - some of the tags are empty inside, f.e: <ul class="chosen-results"></ul>
+6. Color contrast is not sufficient - for some elements, contrast is less than 4.5:1 f.e.: <div class="menu-control__toggle>EN</div> element has contrast 1.83: 1
+7. Line height is below minimum value - The line-height for paragraphs should be at least 1.5 times the font size.
+8. Font size is fixed - font-size use px unit instead em/rem
+9. Form field is not labeled - Every form element should have a descriptive text label.
+10. Line height is fixed - line-height use px unit instead em/rem
+
+
 
 ### Wave
 
@@ -67,9 +80,10 @@ In my opinion, all three tools gave us a list of existing problems for our site 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/45437538/207312878-98c678d4-b762-4ac0-8bcb-9ec980c98294.png">
 
 List of contrast issues:
-1. Bad contrast for h1 title as we have additional animated elements (snowflakes)
-2. Bad readable selection title “Find your training” as it used so light gray color
-3. Bad readable cart title and language options
+1. As a general result we can see that the long list of elements has bad contrast and doesn't highlighted because has contrast ratio less then 4.5:1
+2. Bad contrast for the h1 title as we have additional animated elements (snowflakes)
+3. Bad readable selection title “Find your training” as it used so light gray color
+4. Bad readable cart title and language options
 <img width="340" alt="image" src="https://user-images.githubusercontent.com/45437538/207313131-9d687a17-bb5d-4c2a-8c69-01a06e3f28d3.png">
 
 
